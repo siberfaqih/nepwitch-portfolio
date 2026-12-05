@@ -365,7 +365,7 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 
 .result-stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
   border-top: 2px solid var(--line);
   border-bottom: 1px solid var(--line-soft);
@@ -376,6 +376,40 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 .result-stats strong { font-family: var(--serif); font-size: 1.6rem; }
 .result-stats span { color: var(--muted); font-size: 0.85rem; line-height: 1.45; }
 
+
+.process {
+  border-top: 1px dashed var(--line-soft);
+  padding-top: 1.2rem;
+  margin: 0 0 1.2rem;
+}
+.process h4 {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lilac-ink);
+  margin: 0 0 1rem;
+}
+.process-steps {
+  list-style: none;
+  margin: 0 0 0.8rem;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+.process-steps li { display: flex; flex-direction: column; gap: 0.4rem; }
+.process-steps img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border: 2px solid var(--line);
+  border-radius: 2px;
+  box-shadow: var(--hard-sm);
+}
+.process-steps strong { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.04em; }
+.process-steps span { color: var(--ink-soft); font-size: 0.9rem; line-height: 1.5; }
 
 .week-plan {
   background: var(--paper-2);
@@ -497,6 +531,8 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   .project-media img { aspect-ratio: 4 / 3.4; }
   .project-media img:nth-child(2) { margin-top: 0; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
+  .result-stats { grid-template-columns: 1fr 1fr; }
+  .process-steps { grid-template-columns: 1fr 1fr; }
   .service-list li { grid-template-columns: 3rem 1fr; }
   .service-list li p { grid-column: 2; }
   .about-card { grid-template-columns: 1fr; }
@@ -507,5 +543,7 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   .nav a:not(.nav-cta) { display: none; }
   .brand small { display: none; }
   .gallery-grid { grid-template-columns: 1fr; }
+  .result-stats { grid-template-columns: 1fr; }
+  .process-steps { grid-template-columns: 1fr; }
   .hero-photo img { aspect-ratio: 4 / 3; }
 }

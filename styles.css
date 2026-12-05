@@ -363,6 +363,20 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 }
 .result-link p { margin: 0; }
 
+.result-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  border-top: 2px solid var(--line);
+  border-bottom: 1px solid var(--line-soft);
+  padding: 1rem 0;
+  margin: 0 0 0.8rem;
+}
+.result-stats div { display: flex; flex-direction: column; gap: 0.15rem; }
+.result-stats strong { font-family: var(--serif); font-size: 1.6rem; }
+.result-stats span { color: var(--muted); font-size: 0.85rem; line-height: 1.45; }
+
+
 .week-plan {
   background: var(--paper-2);
   border: 2px solid var(--line);

@@ -8,22 +8,24 @@
    - Type does the work: Fraunces for display, Inter for body,
      Space Mono for labels, captions and numbers. Everything labelled
      like field notes: N°01, WEEK 1, FIG. A.
-   - Palette is flat and deliberate: plum ink, warm paper, one lilac,
-     one coffee brown. Nothing else. */
+   - Palette is flat and deliberate — the user's own four colours:
+     #CB7087 dusty rose, #EDBECA light pink, #FFD6DC pale pink,
+     #FFF1E4 cream. Ink is a deep rose-plum derived from #CB7087
+     (#3F1E2A) so text stays readable. Nothing else. */
 
 :root {
-  --ink: #241526;
-  --ink-soft: #46354a;
-  --paper: #fff8ef;
-  --paper-2: #f7ead6;
-  --card: #fffdf8;
-  --lilac: #8f5fd0;
-  --lilac-ink: #5b2d9e;
-  --lilac-wash: #efe4fa;
-  --coffee: #8a5a2b;
-  --line: #241526;
-  --line-soft: #d9c9ae;
-  --muted: #6f5f74;
+  --ink: #3F1E2A;
+  --ink-soft: #6E3B4C;
+  --paper: #FFF1E4;
+  --paper-2: #FFD6DC;
+  --card: #FFF9F2;
+  --lilac: #CB7087;
+  --lilac-ink: #9C4A62;
+  --lilac-wash: #EDBECA;
+  --coffee: #9C4A62;
+  --line: #3F1E2A;
+  --line-soft: #EBC9CF;
+  --muted: #96707C;
   --hard: 5px 5px 0 var(--ink);
   --hard-sm: 3px 3px 0 var(--ink);
   --serif: "Fraunces", Georgia, serif;
@@ -115,7 +117,7 @@ h1 em, h2 em { font-style: italic; color: var(--lilac-ink); }
   width: 2.1rem;
   height: 2.1rem;
   background: var(--ink);
-  color: #e9d5ff;
+  color: #FFD6DC;
   font-size: 1.15rem;
   border-radius: 2px;
 }
@@ -407,18 +409,18 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   grid-template-columns: 1.25fr 1fr;
   gap: clamp(1.5rem, 4vw, 3rem);
   background: var(--ink);
-  color: #f6ecff;
+  color: #FFF1E4;
   border-radius: 2px;
   padding: clamp(1.8rem, 4vw, 2.8rem);
   border: 2px solid var(--ink);
-  outline: 1.5px dashed rgba(201, 167, 235, 0.55);
+  outline: 1.5px dashed rgba(203, 112, 135, 0.6);
   outline-offset: -12px;
 }
 .about-card h2 { color: #fff; }
 .about-card .eyebrow { color: var(--lilac); }
-.about-card .eyebrow::before { color: #e9d5ff; }
+.about-card .eyebrow::before { color: #FFD6DC; }
 .about-lede { font-size: 1.08rem; }
-.about-card p { color: #e8dcf2; }
+.about-card p { color: #F3D9DE; }
 .about-facts h3 {
   color: #fff;
   font-size: 1rem;
@@ -427,8 +429,8 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   text-transform: uppercase;
   margin: 0 0 0.7rem;
 }
-.about-facts .tags li { background: transparent; border-color: #c9a7eb; color: #e9d5ff; }
-.about-list { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; gap: 0.35rem; color: #e8dcf2; }
+.about-facts .tags li { background: transparent; border-color: #CB7087; color: #FFD6DC; }
+.about-list { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; gap: 0.35rem; color: #F3D9DE; }
 .about-list li::before { content: "☾  "; color: var(--lilac); }
 
 /* --- Contact --- */

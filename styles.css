@@ -9,16 +9,16 @@
      Space Mono for labels, captions and numbers. Everything labelled
      like field notes: N°01, WEEK 1, FIG. A.
    - Palette is flat and deliberate — the user's own four colours:
-     #CB7087 dusty rose, #EDBECA light pink, #FFD6DC pale pink,
-     #FFF1E4 cream. Ink is a deep rose-plum derived from #CB7087
+     #CB7087 dusty rose, #EDBECA light pink, #FFD6DC pale pink
+     on a white base. Ink is a deep rose-plum derived from #CB7087
      (#3F1E2A) so text stays readable. Nothing else. */
 
 :root {
   --ink: #3F1E2A;
   --ink-soft: #6E3B4C;
-  --paper: #FFF1E4;
+  --paper: #FFFFFF;
   --paper-2: #FFD6DC;
-  --card: #FFF9F2;
+  --card: #FFFFFF;
   --lilac: #CB7087;
   --lilac-ink: #9C4A62;
   --lilac-wash: #EDBECA;
@@ -409,7 +409,7 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   grid-template-columns: 1.25fr 1fr;
   gap: clamp(1.5rem, 4vw, 3rem);
   background: var(--ink);
-  color: #FFF1E4;
+  color: #FFD6DC;
   border-radius: 2px;
   padding: clamp(1.8rem, 4vw, 2.8rem);
   border: 2px solid var(--ink);

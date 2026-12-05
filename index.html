@@ -310,6 +310,7 @@
   function apply() {
     img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + scale + ')';
     zoomLabel.textContent = Math.round(scale * 100) + '%';
+    stage.classList.toggle('zoomed', scale > 1);
   }
   function show(i) {
     idx = (i + items.length) % items.length;

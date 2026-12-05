@@ -9,6 +9,7 @@ Live site (once GitHub Pages is enabled): `https://siberfaqih.github.io/nepwitch
 - `index.html` — one page, following the Upwork-portfolio principle: one line about who she is, three featured projects told as **Problem → Solution → Result**, then the contact CTA.
 - `styles.css` — no frameworks, no JavaScript. Dusty-rose palette #CB7087 / #EDBECA / #FFD6DC on white (deep rose-plum ink #3F1E2A for text), Fraunces + Inter + Space Mono.
 - `assets/` — real photos from the Sasino Coffee Wonogiri field work (KKL, Jan 2024), optimised for the web.
+- Photo viewer: click/tap any photo to open it full-screen — zoom in/out with + / − buttons, scroll wheel or double-tap, drag to pan when zoomed, swipe or arrow keys to move between photos, Esc or × to close. Fully responsive.
 
 ## The three featured projects
 

@@ -199,7 +199,7 @@
     <div class="section-head">
       <p class="eyebrow">Behind the scenes</p>
       <h2>Shot on location, edited on the spot.</h2>
-      <p class="section-sub">Planning on paper, shooting in the shop, cutting on a tablet between tables. That&rsquo;s the whole workflow — no studio required.</p>
+      <p class="section-sub">Planning on paper, shooting in the shop, cutting on a tablet between tables. That&rsquo;s the whole workflow — no studio required. Click any photo to open it full-screen — zoom with + / &minus;, swipe to move between photos.</p>
     </div>
     <div class="gallery-grid">
       <figure><img src="assets/sasino-night.jpg" alt="Evening discussion at Sasino Coffee with the team" loading="lazy"><figcaption>Evening review at Sasino</figcaption></figure>
@@ -274,5 +274,98 @@
   <p class="muted small">© 2026 Nepwitch. Made with a plan, not just a trend.</p>
 </footer>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <div class="lightbox-top">
+    <span class="lightbox-count" id="lightbox-count"></span>
+    <span class="lightbox-caption" id="lightbox-caption"></span>
+  </div>
+  <div class="lightbox-stage" id="lightbox-stage">
+    <img id="lightbox-img" src="" alt="">
+  </div>
+  <div class="lightbox-controls">
+    <button type="button" id="lb-prev" aria-label="Previous photo">&larr;</button>
+    <button type="button" id="lb-zoom-out" aria-label="Zoom out">&minus;</button>
+    <span id="lb-zoom-label">100%</span>
+    <button type="button" id="lb-zoom-in" aria-label="Zoom in">+</button>
+    <button type="button" id="lb-next" aria-label="Next photo">&rarr;</button>
+    <button type="button" id="lb-close" aria-label="Close viewer">&times;</button>
+  </div>
+</div>
+<script>
+(function () {
+  var imgs = Array.prototype.slice.call(document.querySelectorAll('.hero-photo img, .project-media img, .gallery-grid img, .process-steps img'));
+  if (!imgs.length) return;
+  var lb = document.getElementById('lightbox');
+  var stage = document.getElementById('lightbox-stage');
+  var img = document.getElementById('lightbox-img');
+  var count = document.getElementById('lightbox-count');
+  var caption = document.getElementById('lightbox-caption');
+  var zoomLabel = document.getElementById('lb-zoom-label');
+  var idx = 0, scale = 1, tx = 0, ty = 0;
+  var items = imgs.map(function (im) {
+    var fig = im.closest('figure');
+    var cap = fig && fig.querySelector('figcaption') ? fig.querySelector('figcaption').textContent : (im.alt || '');
+    return { src: im.getAttribute('src'), alt: im.alt || '', cap: cap };
+  });
+  function apply() {
+    img.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + scale + ')';
+    zoomLabel.textContent = Math.round(scale * 100) + '%';
+  }
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    scale = 1; tx = 0; ty = 0;
+    img.src = items[idx].src;
+    img.alt = items[idx].alt;
+    count.textContent = (idx + 1) + ' / ' + items.length;
+    caption.textContent = items[idx].cap;
+    apply();
+  }
+  function open(i) { show(i); lb.hidden = false; document.body.style.overflow = 'hidden'; }
+  function close() { lb.hidden = true; document.body.style.overflow = ''; }
+  function zoom(f) {
+    scale = Math.min(4, Math.max(1, +(scale * f).toFixed(2)));
+    if (scale === 1) { tx = 0; ty = 0; }
+    apply();
+  }
+  imgs.forEach(function (im, i) { im.addEventListener('click', function () { open(i); }); });
+  document.getElementById('lb-close').addEventListener('click', close);
+  document.getElementById('lb-prev').addEventListener('click', function () { show(idx - 1); });
+  document.getElementById('lb-next').addEventListener('click', function () { show(idx + 1); });
+  document.getElementById('lb-zoom-in').addEventListener('click', function () { zoom(1.5); });
+  document.getElementById('lb-zoom-out').addEventListener('click', function () { zoom(1 / 1.5); });
+  stage.addEventListener('click', function (e) { if (e.target === stage) close(); });
+  img.addEventListener('dblclick', function () {
+    if (scale > 1) { scale = 1; tx = 0; ty = 0; } else { scale = 2.5; }
+    apply();
+  });
+  stage.addEventListener('wheel', function (e) { e.preventDefault(); zoom(e.deltaY < 0 ? 1.2 : 1 / 1.2); }, { passive: false });
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(idx - 1);
+    else if (e.key === 'ArrowRight') show(idx + 1);
+    else if (e.key === '+' || e.key === '=') zoom(1.5);
+    else if (e.key === '-') zoom(1 / 1.5);
+  });
+  var startX = 0, startY = 0, dragging = false, panX = 0, panY = 0;
+  stage.addEventListener('pointerdown', function (e) {
+    dragging = true; startX = e.clientX; startY = e.clientY;
+    panX = e.clientX - tx; panY = e.clientY - ty;
+    try { stage.setPointerCapture(e.pointerId); } catch (_) {}
+  });
+  stage.addEventListener('pointermove', function (e) {
+    if (!dragging || scale <= 1) return;
+    tx = e.clientX - panX; ty = e.clientY - panY; apply();
+  });
+  stage.addEventListener('pointerup', function (e) {
+    if (!dragging) return; dragging = false;
+    if (scale === 1) {
+      var dx = e.clientX - startX;
+      if (dx < -60) show(idx + 1);
+      else if (dx > 60) show(idx - 1);
+    }
+  });
+})();
+</script>
 </body>
 </html>

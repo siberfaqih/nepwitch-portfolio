@@ -343,6 +343,26 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   color: var(--ink);
 }
 
+.result-link {
+  border: 2px solid var(--line);
+  background: var(--lilac-wash);
+  border-radius: 2px;
+  padding: 1rem 1.2rem;
+  box-shadow: var(--hard-sm);
+  margin: 0 0 1.2rem;
+}
+.result-link strong {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--lilac-ink);
+  margin-bottom: 0.3rem;
+}
+.result-link p { margin: 0; }
+
 .week-plan {
   background: var(--paper-2);
   border: 2px solid var(--line);

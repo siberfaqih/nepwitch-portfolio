@@ -1,6 +1,6 @@
 # Nepwitch — Nadia Estia Putri | Social Media Specialist
 
-Portfolio website for **Nadia Estia Putri** (brand: **Nepwitch**), Social Media Specialist from Yogyakarta, Indonesia.
+Portfolio website for **Nadia Estia Putri** (brand: **Nepwitch**), Social Media Specialist based in Bekasi, Indonesia.
 
 Live site (once GitHub Pages is enabled): `https://siberfaqih.github.io/nepwitch-portfolio/`
 
@@ -12,7 +12,7 @@ Live site (once GitHub Pages is enabled): `https://siberfaqih.github.io/nepwitch
 
 ## The three featured projects
 
-1. **Sasino Coffee Wonogiri** — 4-week TikTok launch & content strategy (KKL, Jan 2024). Week 1: what is Sasino Coffee? Week 2: Anak SKENA. Week 3: food & drinks (Rice Bowl, Banana Split). Week 4: December event. Location: in front of SMA Negeri 1 Wonogiri. TikTok: [@sasino_coffee](https://www.tiktok.com/@sasino_coffee).
+1. **Sasino Coffee Wonogiri** — 4-week TikTok launch & content strategy (KKL, Jan 2024). Week 1: what is Sasino Coffee? Week 2: Anak SKENA. Week 3: food & drinks (Rice Bowl, Banana Split). Week 4: December event. Location: in front of SMA Negeri 1 Wonogiri. TikTok: [@sasino_coffee](https://www.tiktok.com/@sasino_coffee) · Instagram: [@sasino_coffee](https://www.instagram.com/sasino_coffee/) — the launch content is shown on the site.
 2. **Keeping TikTok safe** — Customer Success Specialist / Content Moderator at Teleperformance (PT Telemarketing Indonesia), TikTok, 12 Jun 2024 – 9 Sep 2025, finishing as Customer Expert.
 3. **Student work, exhibited like real work** — COMMENT'23 exhibition coordination, Communication Science Ambassadors, 1st Place & Favorite Winner at the 2022 Music Appreciation Competition (Gunadarma University), Favorite Winner Fikomm Ambassador 2022.
 
@@ -20,7 +20,7 @@ Live site (once GitHub Pages is enabled): `https://siberfaqih.github.io/nepwitch
 
 - S1 Communication Science, Mercu Buana University Yogyakarta, 2020–2024, Visual Communication, GPA 3.64/4.00.
 - Tools: Premiere Pro, Photoshop, After Effects, Illustrator, Lightroom, Audition, CapCut, TikTok Studio, MS Office. Also: content creation, voice-over, infographic design, public speaking, marketing & content analysis.
-- Contact: nadiaestia@gmail.com · [LinkedIn](https://www.linkedin.com/in/nadia-estia-putri-506645289) · +62 895-3308-54336
+- Contact: nepwitch@gmail.com · TikTok/Instagram @nepwitch · [LinkedIn](https://www.linkedin.com/in/nadia-estia-putri-506645289) · 0851-7990-7394
 
 ## Run it locally
 

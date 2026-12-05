@@ -232,7 +232,7 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 .hero-proof strong .unit { font-size: 1rem; color: var(--muted); }
 .hero-proof span { color: var(--muted); font-size: 0.88rem; line-height: 1.45; }
 
-.hero-photo { margin: 0; position: relative; }
+.hero-photo { margin: 0 auto; max-width: 760px; position: relative; }
 .hero-photo img {
   width: 100%;
   aspect-ratio: 16 / 8.2;
@@ -264,6 +264,8 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 .project:first-of-type { border-top: none; }
 .project-flip .project-media { order: 2; }
 .project-flip .project-body { order: 1; }
+.project-text-only { grid-template-columns: 1fr; }
+.project-text-only .project-body { max-width: 46rem; }
 
 .project-media {
   display: grid;

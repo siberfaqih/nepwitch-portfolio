@@ -1,0 +1,41 @@
+# Nepwitch — Nadia Estia Putri | Social Media Specialist
+
+Portfolio website for **Nadia Estia Putri** (brand: **Nepwitch**), Social Media Specialist from Yogyakarta, Indonesia.
+
+Live site (once GitHub Pages is enabled): `https://siberfaqih.github.io/nepwitch-portfolio/`
+
+## What's inside
+
+- `index.html` — one page, following the Upwork-portfolio principle: one line about who she is, three featured projects told as **Problem → Solution → Result**, then the contact CTA.
+- `styles.css` — no frameworks, no JavaScript. Deep plum + warm cream + lilac, Fraunces + Inter.
+- `assets/` — real photos from the Sasino Coffee Wonogiri field work (KKL, Jan 2024), optimised for the web.
+
+## The three featured projects
+
+1. **Sasino Coffee Wonogiri** — 4-week TikTok launch & content strategy (KKL, Jan 2024). Week 1: what is Sasino Coffee? Week 2: Anak SKENA. Week 3: food & drinks (Rice Bowl, Banana Split). Week 4: December event. Location: in front of SMA Negeri 1 Wonogiri. TikTok: [@sasino_coffee](https://www.tiktok.com/@sasino_coffee).
+2. **Keeping TikTok safe** — Customer Success Specialist / Content Moderator at Teleperformance (PT Telemarketing Indonesia), TikTok, 12 Jun 2024 – 9 Sep 2025, finishing as Customer Expert.
+3. **Student work, exhibited like real work** — COMMENT'23 exhibition coordination, Communication Science Ambassadors, 1st Place & Favorite Winner at the 2022 Music Appreciation Competition (Gunadarma University), Favorite Winner Fikomm Ambassador 2022.
+
+## Background (from CV)
+
+- S1 Communication Science, Mercu Buana University Yogyakarta, 2020–2024, Visual Communication, GPA 3.64/4.00.
+- Tools: Premiere Pro, Photoshop, After Effects, Illustrator, Lightroom, Audition, CapCut, TikTok Studio, MS Office. Also: content creation, voice-over, infographic design, public speaking, marketing & content analysis.
+- Contact: nadiaestia@gmail.com · [LinkedIn](https://www.linkedin.com/in/nadia-estia-putri-506645289) · +62 895-3308-54336
+
+## Run it locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Enable GitHub Pages
+
+Repo → Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, folder `/ (root)` → Save. The site then lives at `https://siberfaqih.github.io/nepwitch-portfolio/`.
+
+## Notes
+
+- No metrics are invented anywhere on this site: where the source material gives no numbers (views, follower growth), the results are described by what was actually delivered — the plan, the scripts, the published drafts.
+- No identity numbers from supporting documents are published here.

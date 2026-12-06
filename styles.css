@@ -146,6 +146,7 @@ h1 em, h2 em { font-style: italic; color: var(--lilac-ink); }
   background: #fff;
   color: var(--ink) !important;
   box-shadow: var(--hard-sm);
+  white-space: nowrap;
 }
 .nav-cta:hover { background: var(--lilac-wash); text-decoration: none; }
 
@@ -612,14 +613,27 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
   .nav a:not(.nav-cta) { display: none; }
   .brand small { display: none; }
 }
+/* Narrow phones (≤400px): the brand + CTA must fit one line, so shrink
+   both and drop the CTA arrow instead of letting the button wrap. */
+@media (max-width: 400px) {
+  .topbar { gap: 0.75rem; }
+  .brand { font-size: 1.3rem; }
+  .brand-mark { width: 1.9rem; height: 1.9rem; }
+  .nav-cta { padding: 0.45rem 0.7rem; font-size: 0.78rem; }
+  .nav-cta-arrow { display: none; }
+}
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
   .field-notes { transform: rotate(0deg); max-width: 420px; }
   .project, .project-flip .project-media, .project-flip .project-body { grid-template-columns: 1fr; }
   .project-media { position: static; order: 0 !important; }
   .project-body { order: 0 !important; }
-  .project-media img { aspect-ratio: 4 / 3.4; }
+  .project-media img { aspect-ratio: 9 / 16; }
   .project-media img:nth-child(2) { margin-top: 0; }
+  /* Certificates are landscape documents: two side by side, the third
+     spans full width so no empty slot is left in the 2-col grid. */
+  .project-media-certs img { aspect-ratio: 4 / 3; }
+  .project-media-certs img:nth-child(3) { grid-column: 1 / -1; aspect-ratio: 16 / 10; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
   .result-stats { grid-template-columns: 1fr 1fr; }
   .process-steps { grid-template-columns: 1fr 1fr; }

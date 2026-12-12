@@ -285,6 +285,9 @@ section { padding: clamp(3rem, 7vw, 5rem) 0; }
 }
 .project-media img:nth-child(2) { margin-top: 1.6rem; transform: rotate(0.8deg); }
 .project-media img:nth-child(1) { transform: rotate(-0.6deg); }
+/* N°02 photos keep their natural shapes: portrait + landscape */
+.project-media.project-media-tp img:nth-child(1) { aspect-ratio: 3 / 4; }
+.project-media.project-media-tp img:nth-child(2) { aspect-ratio: 4 / 3; }
 
 .project-no {
   font-family: var(--mono);
